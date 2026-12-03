@@ -1,0 +1,2 @@
+# Blocks direct web access to card data and the admin password hash (Apache).
+Require all denied

@@ -1,0 +1,15 @@
+# Admin password hash: never commit
+data/admin.json
+
+# Personal content: your messages, her photos and the song stay on your computer/server only.
+# (The card falls back to the default text when data/config.json is missing.)
+data/config.json
+assets/*
+!assets/.gitkeep
+!assets/index.html
+
+# Her answers and messages back to you
+data/responses.json
+
+# Backups of your settings
+data/*.backup.json
